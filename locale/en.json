@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Notes",
+    "description": "A Markdown notebook in the right Sidebar: edit and preview side by side, quote the whole note or a selection into the chat, export it to TXT/MD on this machine, and let Harness read or edit it through the notes tool. Open it with /notes, the Notes card in the Sidebar's + guide, or Cmd/Ctrl+Alt+N. Notes live in ~/.dsh/notes/notes.json (configurable); their text reaches the model only when you quote it or Harness reads it. The Sidebar needs an open chat."
+  }
+}

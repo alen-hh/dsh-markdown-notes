@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "笔记",
+    "description": "右侧边栏的 Markdown 笔记本：编辑与预览分屏，一键把整篇或选中内容引用到对话，把笔记导出为 TXT/MD 到本机；Harness 也能通过 notes 工具读取和修改笔记。入口：输入 /notes、右侧栏「+」里的「笔记」卡片，或按 Cmd/Ctrl+Alt+N。笔记保存在本机 ~/.dsh/notes/notes.json（插件配置可改路径），只有被引用或 Harness 读取时内容才进入模型上下文；右侧栏需要先打开一个会话。"
+  }
+}

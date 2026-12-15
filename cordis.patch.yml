@@ -1,0 +1,7 @@
+# notes：右侧边栏的 Markdown 笔记本。
+# Host 半保存笔记文档、注册 notes 工具与 /dsh-notes 本机路由；
+# Client 半负责标签页、编辑/预览分屏、引用、导出与各入口。
+- insert:
+    - id: notes
+      name: 'dsh-markdown-notes'
+      config: {}
