@@ -41,7 +41,7 @@ async function loadFactory() {
   const window = { __ModuleLoader__: { load: (loaded) => { entry = loaded } } }
   // eslint-disable-next-line no-new-func
   new Function('window', source)(window)
-  assert.equal(entry.id, 'dsh-notes', 'the bundle registers the package id')
+  assert.equal(entry.id, 'dsh-markdown-notes', 'the bundle registers the package id')
   assert.equal(typeof entry.factory, 'function')
   return entry.factory
 }

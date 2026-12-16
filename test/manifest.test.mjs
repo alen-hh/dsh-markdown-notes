@@ -82,8 +82,9 @@ test('the host half exports the plugin and its testable helpers', async () => {
 
 test('the client half registers the package factory and every seat', async () => {
   const client = await readText('client.js')
+  const manifest = JSON.parse(await readText('package.json'))
   assert.match(client, /window\.__ModuleLoader__\.load\(/u)
-  assert.match(client, /id: 'dsh-notes'/u)
+  assert.match(client, new RegExp(`id: '${manifest.name}'`, 'u'), 'the loader id matches the package name')
   assert.match(client, /factory\(require\)/u)
   assert.match(client, /sidebarRightTabs\.register/u)
   assert.match(client, /sidebar\.right\.pane\.tab/u)

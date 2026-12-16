@@ -17,7 +17,7 @@
  */
 
 window.__ModuleLoader__.load({
-  id: 'dsh-notes',
+  id: 'dsh-markdown-notes',
   factory(require) {
     const React = require('react')
     const { createPortal } = require('react-dom')
