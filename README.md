@@ -41,7 +41,7 @@ You can also use **Settings → Plugins → Add plugin** and choose the local di
 | --- | --- |
 | Type `/notes` and press Enter | Open the right sidebar "Notes" tab and focus the editor |
 | Right sidebar "+" → guide page → "Notes" card | Same as above |
-| `Cmd/Ctrl + Alt + N` | Same as above; when there is no foreground session the status bar prompts "Open a conversation first" (`先打开一个对话`) |
+| `Cmd/Ctrl + Alt + N` | Same as above; when there is no foreground session the status bar prompts "Open a chat first" |
 
 The right sidebar requires an open session. The notebook itself is a single cross-session one and does not switch with sessions.
 
@@ -49,7 +49,7 @@ The right sidebar requires an open session. The notebook itself is a single cros
 
 - Top tool row: note list toggle, title input, quote, save as Markdown, more actions.
 - View: **Edit / Split / Preview** three states; opening the notes panel starts in the "Edit" view, and switching applies only within the current panel. In split view, a panel width ≥ 520px splits left/right; narrower widths automatically switch to top/bottom.
-- The editor for an empty note shows the placeholder "Markdown is supported." (`支持 Markdown 语法。`).
+- The editor for an empty note shows the placeholder "Markdown supported.".
 - ☰ opens the notes modal: the list shows title, updated time, and character count; click a row to switch notes; the trash icon on the right of each row turns into "Confirm delete" on the first click and deletes on the second; "New note" at the top creates one and goes straight into editing.
 - The status row shows save status and character count; one-off notices such as save success, export path, and quote result also appear here, and revert automatically after 4 seconds.
 - `Cmd/Ctrl+S` in the editor saves and exports Markdown; `Tab` inserts two spaces in the editor.
@@ -84,7 +84,7 @@ The default directory is `~/Downloads`. The filename comes from the title (illeg
 `⋯` → "Let Harness edit" inserts the following sentence at the composer cursor (with a newline first if there is content):
 
 ```
-请用 notes 工具查看并修改我的笔记「标题」（id：n_xxxxxxxxxxxx）。
+Use the notes tool to read and edit my note "Title" (id: n_xxxxxxxxxxxx).
 ```
 
 Add your request and send. After Harness makes changes, the panel polls every 3 seconds (switching back to the tab refreshes immediately); when the editor is not focused and has no unsaved changes, the latest content is loaded automatically; otherwise a "There are new changes / This note was just modified" banner appears, letting you choose to load the latest or keep the local version and overwrite. A save started while editing carries a version number; if rejected it returns 409 and does not silently overwrite; the last autosave when closing the tab also carries a version number.
